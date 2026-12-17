@@ -1,0 +1,32 @@
+# Linux kernel module build artifacts
+*.ko
+*.o
+*.mod
+*.mod.c
+*.mod.cmd
+.*.cmd
+*.symvers
+*.order
+Module.symvers
+modules.order
+.tmp_versions/
+
+# Android APK & overlay build artifacts
+*.apk
+*.keystore
+*.jks
+overlay-src/build/
+build/
+
+# Test binaries
+test_clock
+test_32
+
+# Local publish helper
+publish_github.ps1
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
