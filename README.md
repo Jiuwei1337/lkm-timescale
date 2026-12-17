@@ -56,7 +56,7 @@ bash overlay-src/build_apk.sh
 ### 首次使用前
 
 1. **懸浮窗權限**：前往手機 **設定 → 應用程式 → 應用程式管理 → UidSpeed → 顯示在其他應用程式上層（懸浮窗）** 手動開啟（或關掉重開一次）。在 ColorOS 16 上僅透過 `adb shell appops` 預授權可能仍會因系統懸浮窗開關未觸發導致視窗隱藏（`mAppOpVisibility=false`）。
-2. **Root 授權**：打開 **SukiSU 管理器 → 超級用戶**，為 `UidSpeed`（`com.lkm.uidspeed`）授予 Root 權限。以固定簽名金鑰覆蓋安裝（`adb install -r`）時 UID 不會變動；若重裝導致舊 UID 殘留，在管理器內重新整理並重切開關即可。
+2. **Root 授權**：打開 **ROOT 管理器 → 超級用戶**，為 `UidSpeed`（`com.lkm.uidspeed`）授予 Root 權限。以固定簽名金鑰覆蓋安裝（`adb install -r`）時 UID 不會變動；若重裝導致舊 UID 殘留，在管理器內重新整理並重切開關即可。
 
 ### 介面操作
 
